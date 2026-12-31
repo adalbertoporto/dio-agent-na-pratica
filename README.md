@@ -1,97 +1,158 @@
 # DIO Agent na Prática
 
-Desafio de Projeto da [DIO](https://dio.me): configure o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) e use as skills dele para estudar, praticar e planejar a sua carreira.
+## Sobre o projeto
 
-## Como fazer
+Este projeto foi desenvolvido como parte do desafio DIO Agent na Prática, com o objetivo de explorar a configuração e utilização de agentes de inteligência artificial e suas Skills para aprendizagem, resolução de desafios e planejamento profissional.
 
-1. Clique em **Use this template** para criar a sua cópia deste repositório.
-2. Siga os passos abaixo, copiando cada prompt para o DIO Agent.
-3. Preencha a seção [Minha entrega](#minha-entrega) e entregue o link da sua cópia na DIO.
+A experiência foi contextualizada na aplicação de inteligência artificial à governança de processos, melhoria contínua, automação corporativa e monitoramento de indicadores de desempenho (KPIs).
 
-## 1. Configure o DIO Agent
+## Tecnologias e ferramentas
 
-- Instale um harness. Recomendamos o [Google Antigravity](https://antigravity.google/docs), mas qualquer um [da lista do DIO Agent](https://github.com/digitalinnovationone/dio-agent#-comece-em-3-passos) funciona.
-- Baixe o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) em **Code**, **Download ZIP**, e extraia.
-- No harness, abra a pasta que tem o arquivo `AGENTS.md` e mande:
+- Google Antigravity — Agent Harness
+- DIO Agent — AI Agent
+- Gemini — Large Language Model
+- GitHub — Documentação e versionamento
+- Markdown — Documentação técnica
 
-```
-Oi!
-Quem é você e como pode me ajudar nos meus estudos na DIO?
-```
+## Objetivos
 
-Se ele se apresentar como DIO Agent, está tudo certo.
-
-## 2. Estudar
-
-Troque o conceito pelo que você quer entender:
-
-```
-Me explica o que é uma skill de um agente de IA.
-Meu nível: uso IA no dia a dia, mas nunca configurei um agente.
-```
-
-## 3. Praticar
-
-Use um desafio em que você travou ou este exemplo:
-
-```
-Estou travado em um Desafio de Código da DIO.
-O desafio pede a soma de todos os números de 1 até N.
-Meu código imprime só o último número, não a soma:
-let n = parseInt(gets());
-let soma = 0;
-for (let i = 1; i <= n; i++) {
-  soma = i;
-}
-print(soma);
-Me ajuda a destravar sem dar a resposta pronta.
-```
-
-## 4. Planejar
-
-Preencha os colchetes com a sua Trilha:
-
-```
-Quero montar um plano de estudos.
-Trilha: [link do seu Bootcamp ou Formação]
-Objetivo: concluir em [4 semanas].
-Meu nível: [iniciante, intermediário ou avançado].
-Tempo: [1 hora por dia, de segunda a sexta].
-```
-
-## Bônus: seu próximo passo
-
-Se você quer construir com IA:
-
-```
-Quero escolher meu próximo passo na Carreira AI Builder.
-Quero construir: [um app para os pedidos do meu negócio].
-Programação: [nenhuma, o básico ou trabalho com isso].
-Objetivo: [tirar uma ideia do papel].
-```
-
----
+- Configurar e utilizar um agente de IA.
+- Compreender os componentes de uma arquitetura de agentes.
+- Explorar Skills reutilizáveis para processos corporativos.
+- Desenvolver o raciocínio para classificação de desvios de desempenho.
+- Elaborar um plano de desenvolvimento profissional em AI Engineering e Agentic AI.
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
+### 1. Configurar
 
-### Configure
+O DIO Agent foi configurado no Google Antigravity, utilizando suas instruções de identidade e comportamento.
 
-_Cole o print do DIO Agent se apresentando._
+O teste inicial confirmou que o agente assumiu corretamente seu papel de mentor de tecnologia e apresentou suas funcionalidades.
 
-### Estudar
+![Configuração do DIO Agent](images/01-configure.png)
 
-_Cole o print da explicação._
+### 2. Estudar
 
-### Praticar
+Nesta etapa, explorei as diferenças e relações entre:
 
-_Cole o print da dica que destravou você._
+- AI Agent
+- Harness
+- Prompt
+- Skill
+- MCP (Model Context Protocol)
+- API
 
-### Planejar
+O agente contextualizou esses conceitos por meio de um cenário de monitoramento de KPIs e identificação de desvios em processos corporativos.
 
-_Cole o print do seu plano de estudos._
+![Estudar - Parte 1](images/02-estudar-01.png)
 
-### Como foi para você
+![Estudar - Parte 2](images/02-estudar-02.png)
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+![Estudar - Parte 3](images/02-estudar-03.png)
+
+### 3. Praticar
+
+O desafio prático consistiu em explorar a transformação de critérios estatísticos de desempenho em regras de decisão para uma Skill reutilizável.
+
+Foram considerados os seguintes intervalos de classificação:
+
+| Classificação | Critério |
+|---|---|
+| Early | Abaixo do P25 |
+| Normal | Entre P25 e P75 |
+| Late | Acima do P75 até P90 |
+| Out of Control | Acima do P90 |
+
+A classificação Out of Control representa, neste exercício, uma categoria de desempenho baseada em percentis, e não necessariamente uma condição de descontrole estatístico.
+
+Durante a interação, foram explorados critérios complementares de criticidade operacional:
+
+- Magnitude do desvio.
+- Frequência e recorrência.
+- Impacto operacional e financeiro.
+- Confiabilidade dos dados.
+- Tratamento de exceções.
+- Necessidade de validação humana.
+
+O agente atuou como mentor, apresentando orientações progressivas para a construção de uma lógica reutilizável, verificável e auditável.
+
+![Praticar - Parte 1](images/03-praticar-01.png)
+
+![Praticar - Parte 2](images/03-praticar-02.png)
+
+![Praticar - Parte 3](images/03-praticar-03.png)
+
+![Praticar - Parte 4](images/03-praticar-04.png)
+
+### 4. Planejar
+
+Foi elaborado um plano inicial de estudos de quatro semanas, considerando uma disponibilidade de cinco horas semanais e o objetivo de desenvolver competências em AI Engineering.
+
+| Semana | Foco | Entregável previsto |
+|---|---|---|
+| 1 | Fundamentos de Python | Script de classificação estatística |
+| 2 | AI Agents, Prompt Engineering e Skills | Skill reutilizável |
+| 3 | LangChain, LangGraph, APIs e MCP | Protótipo de agente |
+| 4 | Governança, Human-in-the-Loop e avaliação | Projeto documentado no GitHub |
+
+O plano estabelece uma trajetória inicial de aprendizagem, integrando conhecimentos técnicos à experiência profissional em governança e gestão de processos.
+
+![Planejar - Parte 1](images/04-planejar-01.png)
+
+![Planejar - Parte 2](images/04-planejar-02.png)
+
+![Planejar - Parte 3](images/04-planejar-03.png)
+
+![Planejar - Parte 4](images/04-planejar-04.png)
+
+### 5. Bônus — Carreira AI Builder
+
+Como atividade complementar, explorei uma trajetória de desenvolvimento profissional direcionada à construção de soluções inteligentes para monitoramento de processos corporativos.
+
+O agente recomendou uma evolução estruturada em:
+
+1. Inteligência Artificial na Prática.
+2. Inteligência Artificial Aplicada a Negócios, como etapa opcional.
+3. Fundamentos de Python.
+4. Orquestração Avançada de Agentes de IA.
+5. Desenvolvimento de soluções SaaS com IA, como evolução futura.
+
+![Bônus - Parte 1](images/05-bonus-01.png)
+
+![Bônus - Parte 2](images/05-bonus-02.png)
+
+## Como foi para você
+
+A utilização do DIO Agent permitiu explorar uma abordagem estruturada de aprendizagem, na qual a inteligência artificial atua como mentora, orientando o raciocínio em vez de simplesmente fornecer respostas prontas.
+
+Ao relacionar os exercícios com minha experiência de 24 anos em governança de processos, melhoria contínua, compliance e automação, pude identificar oportunidades de aplicação de agentes de IA em contextos corporativos.
+
+Um dos principais aprendizados foi a importância de separar a classificação estatística da criticidade operacional, incorporando critérios de confiabilidade dos dados, rastreabilidade e supervisão humana.
+
+A experiência também contribuiu para estruturar uma trajetória de desenvolvimento em AI Engineering e Agentic AI, aproveitando minha experiência profissional como base para a construção futura de soluções inteligentes.
+
+## Próximos passos
+
+- Consolidar conhecimentos em Python.
+- Desenvolver uma Skill para monitoramento de KPIs.
+- Construir um protótipo de agente de análise de processos.
+- Explorar integrações utilizando APIs e MCP.
+- Implementar critérios de governança, segurança e avaliação de agentes.
+
+## Referências
+
+- [Digital Innovation One](https://www.dio.me/)
+- [Repositório original do desafio](https://github.com/digitalinnovationone/dio-agent-na-pratica)
+- [Google Antigravity](https://antigravity.google/)
+- [Python](https://docs.python.org/)
+- [LangChain e LangGraph](https://docs.langchain.com/)
+- [Model Context Protocol](https://modelcontextprotocol.io/)
+
+## Autor
+
+**Adalberto Porto**
+
+Process Governance | Continuous Improvement | AI & Automation
+
+[GitHub](https://github.com/adalbertoporto)
